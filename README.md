@@ -127,9 +127,6 @@ Through this project, I applied several fundamental programming concepts:
 - The calculator supports basic scientific operations but does not evaluate complex mathematical expressions.
 - The history has a maximum capacity of 100 calculations.
 
-## Acknowledgment
-
-This project was developed as part of CS50x: Introduction to Computer Science. AI assistance was used during development for guidance and code suggestions. I reviewed and tested the implementation as part of my learning process.
 
 ## Conclusion
 
