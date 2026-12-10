@@ -7,6 +7,8 @@
 **Language:** C  
 **Project:** Advanced C Calculator
 
+#### Video Demo: https://www.youtube.com/watch?v=zXsLEm4I_ow
+
 ## Description
 
 Advanced C Calculator is a command-line calculator developed in the C programming language as my CS50x Final Project.
